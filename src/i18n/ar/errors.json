@@ -1,0 +1,12 @@
+{
+  "badRequest": "طلب غير صحيح",
+  "unauthorized": "وصول غير مصرح",
+  "forbidden": "وصول محظور",
+  "notFound": "المورد غير موجود",
+  "conflict": "المورد موجود بالفعل",
+  "internalServerError": "خطأ داخلي في الخادم",
+  "validationFailed": "فشل التحقق",
+  "invalidCredentials": "بيانات اعتماد غير صالحة",
+  "tokenExpired": "انتهت صلاحية الرمز",
+  "tokenInvalid": "رمز غير صالح"
+}

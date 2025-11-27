@@ -1,0 +1,14 @@
+{
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "createdAt": "Created At",
+  "updatedAt": "Updated At",
+  "user": {
+    "created": "User created successfully",
+    "updated": "User updated successfully",
+    "deleted": "User deleted successfully",
+    "notFound": "User not found",
+    "alreadyExists": "User already exists"
+  }
+}

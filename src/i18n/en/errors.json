@@ -1,0 +1,12 @@
+{
+  "badRequest": "Bad request",
+  "unauthorized": "Unauthorized access",
+  "forbidden": "Access forbidden",
+  "notFound": "Resource not found",
+  "conflict": "Resource already exists",
+  "internalServerError": "Internal server error",
+  "validationFailed": "Validation failed",
+  "invalidCredentials": "Invalid credentials",
+  "tokenExpired": "Token has expired",
+  "tokenInvalid": "Invalid token"
+}

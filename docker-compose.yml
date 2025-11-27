@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  # Application
+  app:
+    build:
+      context: .
+      target: production
+    container_name: gold-standard-api
+    restart: unless-stopped
+    ports:
+      - "xxxx:xxxx"
+    environment:
+      - NODE_ENV=development
+      - MONGODB_URI=mongodb://mongodb:xxxxx/gold-standard-db
+      - REDIS_HOST=redis
+      - REDIS_PORT=xxxx
+    depends_on:
+      - mongodb
+      - redis
+    volumes:
+      - ./src:/app/src # Hot reload in development
+      - ./uploads:/app/uploads
+    networks:
+      - gold-standard-network
+
+  # MongoDB
+  mongodb:
+    image: mongo:7
+    container_name: gold-standard-mongodb
+    restart: unless-stopped
+    ports:
+      - "xxxxx:xxxxx"
+    environment:
+      - MONGO_INITDB_DATABASE=gold-standard-db
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - gold-standard-network
+
+  # Redis
+  redis:
+    image: redis:7-alpine
+    container_name: gold-standard-redis
+    restart: unless-stopped
+    ports:
+      - "xxxx:xxxx"
+    volumes:
+      - redis_data:/data
+    networks:
+      - gold-standard-network
+
+volumes:
+  mongodb_data:
+  redis_data:
+
+networks:
+  gold-standard-network:
+    driver: bridge

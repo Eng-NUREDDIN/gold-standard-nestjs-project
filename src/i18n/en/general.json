@@ -1,0 +1,11 @@
+{
+  "welcome": "Welcome to the Gold Standard API",
+  "hello": "Hello",
+  "goodbye": "Goodbye",
+  "success": "Operation completed successfully",
+  "created": "Resource created successfully",
+  "updated": "Resource updated successfully",
+  "deleted": "Resource deleted successfully",
+  "notFound": "Resource not found",
+  "invalidRequest": "Invalid request parameters"
+}
